@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-18T08:25:53.962Z",
+  "lastUpdated": "2026-12-18T15:16:22.401Z",
   "fact": {
     "data": {
       "1797544800": {
@@ -69,12 +69,12 @@
           "10": "no",
           "11": "no",
           "12": "no",
-          "13": "no",
-          "14": "no",
-          "15": "first",
+          "13": "yes",
+          "14": "yes",
+          "15": "yes",
           "16": "yes",
           "17": "yes",
-          "18": "second",
+          "18": "no",
           "19": "no",
           "20": "no",
           "21": "no",
@@ -100,8 +100,8 @@
           "15": "yes",
           "16": "yes",
           "17": "yes",
-          "18": "second",
-          "19": "no",
+          "18": "yes",
+          "19": "second",
           "20": "no",
           "21": "no",
           "22": "no",
@@ -125,7 +125,7 @@
           "14": "no",
           "15": "no",
           "16": "no",
-          "17": "first",
+          "17": "no",
           "18": "yes",
           "19": "yes",
           "20": "yes",
@@ -150,9 +150,9 @@
           "13": "no",
           "14": "no",
           "15": "no",
-          "16": "no",
-          "17": "no",
-          "18": "no",
+          "16": "yes",
+          "17": "yes",
+          "18": "yes",
           "19": "yes",
           "20": "yes",
           "21": "yes",
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "18.12.2026 08:47",
+    "update": "18.12.2026 16:34",
     "today": 1797544800
   },
   "preset": {
@@ -2695,22 +2695,22 @@
         }
       }
     },
-    "updateFact": "18.12.2026 08:47"
+    "updateFact": "18.12.2026 16:34"
   },
   "attention": {
     "text": "Ми проводимо технічні роботи, деякі сервіси тимчасово недоступні. Повідомляйте про відсутність світла в чат-боті Viber або Telegram"
   },
   "lastUpdateStatus": {
-    "status": "error",
-    "ok": false,
-    "code": 422,
-    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua/outage-data-ua/outputs/kyiv-region.html",
-    "at": "2026-12-18T08:32:14.960Z",
-    "attempt": 63422
+    "status": "parsed",
+    "ok": true,
+    "code": 200,
+    "message": null,
+    "at": "2026-12-18T15:16:22.400Z",
+    "attempt": 63503
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "2eaf72dd8faaa9a5a7a41759393811fd3e397a57b627cf440ae9715702129bf8",
+    "contentHash": "cf480f6627dae6e04ed8524ff5a24db4d35a582b2f21d76397e0ca5ce74fd005",
     "attentionHash": "28467b66624af88f197c634e6d3e6c43c8438f290e0c5fcba88e5fa8155960d9"
   },
   "regionAffiliation": "Київська обл."
