@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-30T22:31:25.200Z",
+  "lastUpdated": "2026-12-31T01:01:36.838Z",
   "fact": {
     "data": {
       "1798668000": {
@@ -60,7 +60,7 @@
           "1": "no",
           "2": "no",
           "3": "no",
-          "4": "no",
+          "4": "first",
           "5": "no",
           "6": "no",
           "7": "no",
@@ -86,9 +86,9 @@
           "1": "no",
           "2": "no",
           "3": "no",
-          "4": "no",
-          "5": "no",
-          "6": "no",
+          "4": "first",
+          "5": "yes",
+          "6": "yes",
           "7": "no",
           "8": "no",
           "9": "no",
@@ -110,7 +110,7 @@
         },
         "GPV3.1": {
           "1": "first",
-          "2": "second",
+          "2": "yes",
           "3": "yes",
           "4": "second",
           "5": "no",
@@ -136,7 +136,7 @@
         },
         "GPV3.2": {
           "1": "first",
-          "2": "second",
+          "2": "yes",
           "3": "yes",
           "4": "second",
           "5": "no",
@@ -219,7 +219,7 @@
           "4": "no",
           "5": "yes",
           "6": "yes",
-          "7": "yes",
+          "7": "second",
           "8": "no",
           "9": "no",
           "10": "no",
@@ -240,12 +240,12 @@
         },
         "GPV5.2": {
           "1": "no",
-          "2": "no",
-          "3": "no",
-          "4": "no",
+          "2": "yes",
+          "3": "yes",
+          "4": "yes",
           "5": "yes",
           "6": "yes",
-          "7": "yes",
+          "7": "second",
           "8": "no",
           "9": "no",
           "10": "no",
@@ -270,8 +270,8 @@
           "3": "no",
           "4": "no",
           "5": "yes",
-          "6": "no",
-          "7": "no",
+          "6": "yes",
+          "7": "yes",
           "8": "no",
           "9": "no",
           "10": "no",
@@ -296,8 +296,8 @@
           "3": "no",
           "4": "no",
           "5": "yes",
-          "6": "first",
-          "7": "no",
+          "6": "yes",
+          "7": "yes",
           "8": "no",
           "9": "no",
           "10": "no",
@@ -598,23 +598,23 @@
     "updateFact": null
   },
   "attention": {
-    "text": "Статус екстрених відключень суперечливий. Графік може не діяти."
+    "text": "Відновлено планові графіки. Резервні дані."
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-30T22:31:25.200Z",
-    "attempt": 64491
+    "at": "2026-12-31T01:01:36.838Z",
+    "attempt": 64497
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "fallback": true,
-    "emergency": null,
+    "emergency": false,
     "bulletin": "cleared",
-    "contentHash": "144b30435a2c1db128dcad00e433fea246b4f41dba3f2f0d3473e472f07a49b3",
-    "attentionHash": "02a453fb49c07f19eca95f0346776ac6ab61b6b1e9a8068c00dbf2cbc10911bf"
+    "contentHash": "5788322f7e0ac5540d685a6f8ea3d3d5adab4f1eb48d89348e6b956a247cbcca",
+    "attentionHash": "46de2e143a4e8371eb7e2ad0ddcb5223175da0149b514fc5ab95ffde3456cc51"
   },
   "regionAffiliation": "Київська обл."
 }
